@@ -28,11 +28,14 @@ User → S3 → Lambda → DynamoDB → CloudWatch
 
 ---
 
- Live Demo
+This project is event-driven and does not have a public URL.
 
-1. Upload a file to S3 bucket
-2. Lambda triggers automatically
-3. Check DynamoDB table (`pipeline-results`)
+To test the system:
+
+1. Upload a file to the S3 bucket  
+2. Lambda function is triggered automatically  
+3. Processed data is stored in DynamoDB (`pipeline-results`)  
+4. Check results in AWS Console  
 
 ---
 
